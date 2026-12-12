@@ -1,0 +1,64 @@
+﻿Q.2 What is your age?(Enter in complete years)    ,Q.5 what is your height?(in M)   ,Q.6 What is your weight?(in kg)  ,Q.7 How many meals do you usually eat in a day?  ,Q.8 On an average day how many fruits do you eat? ,Q.9 How many vegetables do you eat in a day?,Approxitemately how much do you drink,Q.11 How many times do you eat fast-food in a week?,Q.12 How many days in a week do you exercise?,13 How many hours do you sleep every night? ,Q.14 Which of the following best describes you?  ,Q.15 How spicy is your usual food?  ,Q.16 What type of diet do you usually follow?," Q.17 Which physical activities do you usually do?
+"
+32,1.6002,75.0,2,2,1,3.5,1,7,6.5,I do not smoke or drink alcohol  ,Medium ,Mixed (Vegetarian & Non-Vegetarian),Walking 
+20,1.48,59.0,2,0,2,1.5,0,4,6.5,I do not smoke or drink alcohol  ,Very spicy ,Mixed (Vegetarian & Non-Vegetarian),Yoga 
+20,1.82,65.0,3,0,1,3.0,3,7,6.5,I do not smoke or drink alcohol  ,Mild ,Mixed (Vegetarian & Non-Vegetarian),Outdoor Sports 
+19,1.54,43.0,2,1,2,2.0,1,2,6.5,I do not smoke or drink alcohol  ,Mild ,Vegetarian ,Walking 
+38,1.68,90.0,2,0,1,2.5,1,2,6.5,I do not smoke or drink alcohol  ,Medium ,Mixed (Vegetarian & Non-Vegetarian) ,Walking 
+20,1.3,43.0,2,1,3,2.0,1,2,6.5,I do not smoke or drink alcohol  ,Medium ,Mixed (Vegetarian & Non-Vegetarian) ,Walking 
+21,1.75,67.0,2,3,2,3.0,4,7,8.0,I do not smoke or drink alcohol  ,Medium ,Mixed (Vegetarian & Non-Vegetarian) ,Walking 
+18,1.04,49.0,2,1,1,1.3,3,7,8.0,I do not smoke or drink alcohol  ,Medium ,Mixed (Vegetarian & Non-Vegetarian) ,Walking 
+15,1.58,40.0,2,1,3,1.0,0,2,6.5,I do not smoke or drink alcohol  ,Medium ,Mixed (Vegetarian & Non-Vegetarian) ,Walking 
+21,1.54,52.0,2,0,0,1.0,1,0,4.5,I do not smoke or drink alcohol  ,Medium ,Vegetarian ,Walking 
+20,1.52,42.0,3,1,1,2.0,0,3,6.5,I do not smoke or drink alcohol  ,Medium ,Mixed (Vegetarian & Non-Vegetarian),Walking 
+22,1.55,52.0,2,0,1,2.0,1,2,6.5,I do not smoke or drink alcohol  ,Medium ,Mixed (Vegetarian & Non-Vegetarian),Walking 
+20,1.45,45.0,3,1,1,1.0,1,2,6.5,I do not smoke or drink alcohol  ,Medium ,Mixed (Vegetarian & Non-Vegetarian),Walking 
+20,1.52,38.0,3,1,1,3.0,2,0,6.5,I do not smoke or drink alcohol  ,Medium ,Mixed (Vegetarian & Non-Vegetarian),Walking 
+23,1.67,63.0,3,0,2,2.0,1,0,4.5,I do not smoke or drink alcohol  ,Medium ,Mixed (Vegetarian & Non-Vegetarian),Gym 
+22,1.75,52.2,2,1,1,3.0,0,2,6.5,I do not smoke or drink alcohol  ,Medium ,Mixed (Vegetarian & Non-Vegetarian),Walking 
+18,1.52,60.0,2,1,1,2.5,1,2,6.5,I do not smoke or drink alcohol  ,Medium ,Vegetarian ,Walking 
+20,1.62,50.0,2,1,1,1.5,2,0,6.5,I do not smoke or drink alcohol  ,Medium ,Vegetarian,Walking 
+65,1.9812,60.0,2,1,2,4.0,0,7,4.5,I do not smoke or drink alcohol  ,Mild ,Mixed (Vegetarian & Non-Vegetarian) ,Yoga 
+23,1.5748,56.0,2,1,1,4.0,0,4,6.5,I do not smoke or drink alcohol  ,Medium,Mixed (Vegetarian & Non-Vegetarian) ,Walking 
+32,1.58,75.0,3,2,2,3.0,0,4,6.5,I do not smoke or drink alcohol  ,Mild,Mixed (Vegetarian & Non-Vegetarian) ,Gym 
+23,1.9809999999999999,47.0,2,0,0,1.0,2,0,6.5,I do not smoke or drink alcohol  ,Medium ,Mixed (Vegetarian & Non-Vegetarian) ,Walking
+20,1.524,65.0,2,1,0,1.0,4,0,6.5,I do not smoke or drink alcohol  ,Medium ,Mixed (Vegetarian & Non-Vegetarian) ,Walking 
+17,1.48,29.0,2,2,0,2.0,2,0,8.0,I do not smoke or drink alcohol  ,Medium ,Mixed (Vegetarian & Non-Vegetarian) ,Walking 
+17,1.5,44.0,2,1,2,3.0,1,7,6.5,I do not smoke or drink alcohol  ,Medium ,Mixed (Vegetarian & Non-Vegetarian) ,Outdoor Sports 
+17,1.86,48.0,2,2,2,4.0,1,2,4.5,I do not smoke or drink alcohol  ,Mild ,Vegetarian,Running/Jogging 
+24,1.9,60.0,3,1,2,4.5,2,4,6.5,I do not smoke or drink alcohol  ,Medium ,Mixed (Vegetarian & Non-Vegetarian) ,Walking
+25,1.76,75.0,2,0,1,2.0,3,3,8.0,I do not smoke or drink alcohol  ,Mild ,Mixed (Vegetarian & Non-Vegetarian) ,Walking 
+17,1.47,38.0,2,1,1,2.0,4,4,6.5,I do not smoke or drink alcohol  ,Very spicy ,Mixed (Vegetarian & Non-Vegetarian) ,Outdoor Sports 
+15,1.57,40.0,2,1,1,3.0,2,7,8.0,I do not smoke or drink alcohol  ,Medium ,Mixed (Vegetarian & Non-Vegetarian) ,Walking 
+24,1.52,65.0,2,1,1,3.0,3,7,6.5,I do not smoke or drink alcohol  ,Very spicy,Mixed (Vegetarian & Non-Vegetarian) ,Walking 
+22,1.9809999999999999,48.0,2,1,1,4.0,2,0,8.0,I do not smoke or drink alcohol  ,Medium ,Non-Vegetarian ,Walking 
+20,1.62,58.0,2,0,0,2.5,0,0,6.5,I do not smoke or drink alcohol  ,Medium ,Mixed (Vegetarian & Non-Vegetarian),Walking 
+21,1.5,50.0,2,0,1,4.0,4,2,6.5,I do not smoke or drink alcohol  ,Medium ,Mixed (Vegetarian & Non-Vegetarian),Walking 
+36,1.8288,68.0,2,1,1,2.0,1,2,6.5,I do not smoke or drink alcohol  ,Medium ,Mixed (Vegetarian & Non-Vegetarian),Walking 
+20,1.78,53.0,2,1,1,3.0,3,7,8.0,I do not smoke or drink alcohol  ,Medium ,Mixed (Vegetarian & Non-Vegetarian),Walking 
+20,1.55,55.0,2,0,1,2.0,0,0,4.5,I do not smoke or drink alcohol  ,Medium ,Mixed (Vegetarian & Non-Vegetarian),Walking 
+21,1.55,55.0,3,1,1,3.0,2,7,6.5,I do not smoke or drink alcohol  ,Medium ,Mixed (Vegetarian & Non-Vegetarian),Walking 
+21,1.8,55.0,2,1,1,4.5,1,7,6.5,I do not smoke or drink alcohol  ,Medium ,Mixed (Vegetarian & Non-Vegetarian),Running/Jogging
+20,1.75,38.0,2,1,2,4.0,1,2,6.5,I do not smoke or drink alcohol  ,Mild ,Mixed (Vegetarian & Non-Vegetarian),Walking 
+20,1.55,45.0,2,0,2,2.0,1,2,6.5,I do not smoke or drink alcohol  ,Medium,Mixed (Vegetarian & Non-Vegetarian),Walking 
+19,1.58,48.0,2,0,1,3.0,3,7,6.5,I do not smoke or drink alcohol  ,Mild ,Mixed (Vegetarian & Non-Vegetarian),Yoga 
+19,1.7018,74.0,2,1,1,5.0,3,7,6.5,I do not smoke or drink alcohol  ,Medium,Mixed (Vegetarian & Non-Vegetarian),Running/Jogging 
+20,1.524,58.0,2,1,1,4.5,0,4,8.0,I do not smoke or drink alcohol  ,Medium,Mixed (Vegetarian & Non-Vegetarian),Walking 
+29,1.5849600000000001,50.0,2,1,2,2.0,2,3,4.5,I do not smoke or drink alcohol  ,Medium,Mixed (Vegetarian & Non-Vegetarian),Walking 
+20,1.55,37.0,2,1,1,3.0,1,4,6.5,I do not smoke or drink alcohol  ,Medium,Mixed (Vegetarian & Non-Vegetarian),Walking 
+31,1.61,65.0,2,1,1,1.0,1,2,6.5,I do not smoke or drink alcohol  ,Medium,Mixed (Vegetarian & Non-Vegetarian),None 
+21,1.6,42.0,2,1,2,3.0,1,3,8.0,I do not smoke or drink alcohol  ,Medium,Mixed (Vegetarian & Non-Vegetarian),None 
+20,1.55,35.0,2,1,1,2.5,1,3,8.0,I do not smoke or drink alcohol  ,Medium,Mixed (Vegetarian & Non-Vegetarian),Walking 
+57,1.75,68.0,2,1,2,4.0,0,7,6.5,I do not smoke or drink alcohol  ,Mild,Mixed (Vegetarian & Non-Vegetarian),Running/Jogging 
+20,1.65,40.0,2,1,2,2.0,1,2,6.5,I do not smoke or drink alcohol  ,Medium ,Vegetarian ,Walking
+27,1.524,65.0,2,0,1,2.0,4,0,4.5,I do not smoke or drink alcohol  ,Medium ,Mixed (Vegetarian & Non-Vegetarian) ,Walking 
+28,1.6459000000000001,45.0,2,1,1,5.5,1,7,4.5,I do not smoke or drink alcohol  ,Medium ,Vegetarian ,Yoga 
+20,1.55,55.0,2,1,2,3.0,0,7,4.5,I do not smoke or drink alcohol  ,Mild ,Mixed (Vegetarian & Non-Vegetarian),Yoga 
+30,1.6764,60.0,2,1,2,5.0,2,7,6.5,I do not smoke or drink alcohol  ,Medium ,Mixed (Vegetarian & Non-Vegetarian),Walking 
+34,1.45,80.0,2,0,2,1.5,4,0,6.5,I do not smoke or drink alcohol  ,Medium ,Mixed (Vegetarian & Non-Vegetarian),None 
+58,1.5,68.0,2,1,2,1.5,0,0,8.0,I do not smoke or drink alcohol  ,Medium ,Mixed (Vegetarian & Non-Vegetarian),None 
+30,1.45,62.0,2,0,2,4.0,2,2,6.5,I do not smoke or drink alcohol  ,Medium ,Mixed (Vegetarian & Non-Vegetarian),Walking
+40,1.55,130.0,2,0,2,1.5,3,0,6.5,I do not smoke or drink alcohol  ,Medium ,Mixed (Vegetarian & Non-Vegetarian),None 
+50,1.55,45.0,2,0,1,1.5,0,0,8.0,I do not smoke or drink alcohol  ,Medium ,Mixed (Vegetarian & Non-Vegetarian),None 
+21,1.54,40.0,2,0,2,1.0,4,0,8.0,I do not smoke or drink alcohol  ,Very spicy ,Mixed (Vegetarian & Non-Vegetarian),None 
+42,1.5,63.0,2,0,2,2.0,0,0,8.0,I do not smoke or drink alcohol  ,Medium,Mixed (Vegetarian & Non-Vegetarian),None 
